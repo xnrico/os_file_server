@@ -1,0 +1,3 @@
+[submodule "include/os_thread_library"]
+	path = include/os_thread_library
+	url = git@github.com:xnrico/os_thread_library.git
